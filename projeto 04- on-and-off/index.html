@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Titulo -->
+    <title>Checkbox button</title>
+    <!-- Titulo -->
+
+    <!-- Meta arquivos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Meta arquivos -->
+
+    <!-- font cloudflare 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Link css -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Link css -->
+
+</head>
+
+<body>
+    <div class="button">
+        <div class="toggle">
+            <input type="checkbox">
+        </div>
+        <div class="text"></div>
+    </div>
+
+    <script>
+       document.querySelector('input').addEventListener('change', function () {
+    document.querySelector('.text').classList.toggle('check');
+});
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Login</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="https:/code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="jquery.passwordstrength.js"></script>
+</head>
+<body>
+    
+    <form>
+        <img src="img/usuario.png" alt="imagem de usuário">   
+        <div class="input-box">
+            <span><i class="fa fa-user-o"></i></span>
+            <input type="text" placeholder="Nome de usuário" required>
+        </div>
+
+        <div class="input-box">
+            <span><i class="fa fa-envelope-o"></i></span>
+            <input type="email" placeholder="Email Id" required>
+        </div>
+
+        <div class="input-box">
+            <span><i class="fa fa-key"></i></span>
+            <input type="password" id="password" placeholder="Senha" required>
+        </div>
+        <button type="submit"><i class="fa fa-sign-in"></i>Registro</button>
+    </form>
+    <script type="text/javascript">
+        $(function() {
+            $("#password").passwordStrength();
+        });
+    </script>
+</body>
+</html>
